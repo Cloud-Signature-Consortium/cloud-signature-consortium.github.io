@@ -1,2 +1,3 @@
-# cloud-signature-consortium.github.io
-Repository for GitHub page with CSC release artifact. spec.cloudsignatureconsortium.org redirects here.
+# Cloud Signature Consortium
+
+This page is going to host CSC specifications and other resources.
